@@ -16,6 +16,17 @@ analysis when AI is off or unreachable.
 
 ---
 
+<!-- watch-it-play:start -->
+## See it in action
+
+A narrated tour of URL Analysis (Nova's AI voice; all data on screen is synthetic sample data).
+
+**[URL Analysis: web performance waterfall, vitals and AI review on a Mac](https://www.youtube.com/watch?v=TkxTrp3jN_U)**
+
+<a href="https://www.youtube.com/watch?v=TkxTrp3jN_U"><img src="https://img.youtube.com/vi/TkxTrp3jN_U/hqdefault.jpg" width="640" alt="URL Analysis: web performance waterfall, vitals and AI review on a Mac"></a>
+
+<!-- watch-it-play:end -->
+
 ## Features
 
 | Feature | Description |
